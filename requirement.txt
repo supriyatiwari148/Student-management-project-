@@ -1,0 +1,28 @@
+Student Management System Requirements
+
+Programming Language
+--------------------
+Java JDK 17 or later
+
+Database
+--------
+MySQL Server 8.0+
+
+Database Connector
+------------------
+MySQL Connector/J 9.7.0
+
+IDE
+---
+Visual Studio Code
+or
+IntelliJ IDEA
+
+Required Java Packages
+----------------------
+java.sql
+java.util
+
+Operating System
+----------------
+Windows 10/11, Linux, or macOS
